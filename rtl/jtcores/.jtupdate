@@ -1,0 +1,42 @@
+[jt03]
+1943
+btiger
+commando
+f1dream
+gng
+gunsmoke
+sectionz
+sarms
+rumble
+tora
+trojan
+
+[jtframe_avatar]
+btiger
+gunsmoke
+commando
+1943
+biocom
+tora
+f1dream
+
+[6809]
+gng
+rumble
+
+[ram-in-sdram]
+# These systems have the main CPU RAM in SDRAM
+sf
+rumble
+
+[68000]
+sf
+biocom
+tora
+f1dream
+
+[custom:mist|sidi]
+commando  -rename jtcom
+gunsmoke  -rename jtgun
+f1dream   -rename jtf1drm
+sectionz  -rename jtsz

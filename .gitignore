@@ -1,0 +1,8 @@
+out/
+build/
+*.jou
+*.log
+*.str
+.Xil/
+__pycache__/
+.DS_Store
