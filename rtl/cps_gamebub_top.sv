@@ -218,6 +218,8 @@ module cps_gamebub_top (
             mem_rdata_r <= user_reg_0;
           end else if (host_mem_address[15:0] == 16'h2000) begin
             mem_rdata_r <= user_reg_2000;
+          end else if (host_mem_address[7:0] == 8'h08) begin
+            mem_rdata_r <= dipsw_reg;
           end else begin
             mem_rdata_r <= {29'd0, host_status_r};
           end
@@ -474,7 +476,7 @@ module cps_gamebub_top (
     end
   end
 
-  wire active_360 = LHBL && LVBL && (x_cnt >= 9'd12) && (x_cnt < 9'd372);
+  wire active_360 = LHBL && LVBL && (x_cnt < 9'd384);
   reg        pxl_tog_96 = 1'b0;
   reg [11:0] pxl_rgb_96 = 12'd0;
   always @(posedge clk96) begin
