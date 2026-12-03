@@ -3,10 +3,11 @@
     "id": "yank.CPS1",
     "name": "Capcom CPS-1",
     "author": "Jotego, yank",
-    "version": "1.0.0",
-    "release_date": "2026-11-29",
+    "version": "1.1.0",
+    "release_date": "2026-12-03",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/yankaihero/gamebub-cps1"
+    "url": "https://github.com/yankaihero/gamebub-cps1",
+    "min_firmware": "1.1.0-beta4"
   },
   "bitstreams": [
     {
